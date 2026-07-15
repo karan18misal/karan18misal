@@ -95,7 +95,6 @@ class Karan:
 ## 🎮 Hobbies
 
 - Watching Anime  
-- Playing Classic RPG Games (GBA era)  
 - Reading Manhwa  
 
 ---
